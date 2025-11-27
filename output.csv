@@ -1,0 +1,6 @@
+name,age,city,salary
+Amit,25,bangalore,500000.0
+Neha,0,mumbai,600000.0
+Rohan,30,delhi,700000.0
+Sara,27,,
+Eof,0,,

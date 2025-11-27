@@ -1,0 +1,11 @@
+name,age,city,salary
+amit,25,bangalore,500000
+neha,,mumbai,600000
+amit,25,bangalore,500000
+rohan,30,delhi,700000
+sara,27,
+gudiya,24,karnataka,600000
+sachin,52,mumbai,900000
+virat,35,delhi,1200000
+dhoni,40,chennai,1100000
+EOF

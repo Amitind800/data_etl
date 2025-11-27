@@ -1,0 +1,180 @@
+2025-11-26 17:49:56,103 - INFO - Reading data from input.csv
+2025-11-26 17:49:56,110 - INFO - loaded 6 rows
+2025-11-26 17:49:56,110 - INFO - Starting cleaning
+2025-11-26 17:49:56,113 - INFO - Cleaning done. Rows now: 5
+2025-11-26 17:49:56,116 - INFO - Wrote CSV to output.csv
+2025-11-26 17:49:56,144 - INFO - Wrote Parquet to output.parquet
+2025-11-26 17:49:56,144 - INFO - ETL completed.
+2025-11-26 17:57:00,140 - INFO - Reading data from input.csv
+2025-11-26 17:57:00,187 - INFO - loaded 6 rows
+2025-11-26 17:57:00,187 - INFO - Starting cleaning
+2025-11-26 17:57:00,227 - INFO - Cleaning done. Rows now: 5
+2025-11-26 17:57:00,234 - INFO - Wrote CSV to output.csv
+2025-11-26 17:57:00,431 - INFO - Wrote Parquet to output.parquet
+2025-11-26 17:57:00,432 - INFO - ETL completed.
+2025-11-26 17:57:00,436 - INFO - Reading data from input.csv
+2025-11-26 17:57:00,439 - INFO - loaded 6 rows
+2025-11-26 17:57:00,440 - INFO - Starting cleaning
+2025-11-26 17:57:00,444 - INFO - Cleaning done. Rows now: 5
+2025-11-26 17:57:00,446 - INFO - Wrote CSV to out.csv
+2025-11-26 17:57:00,453 - INFO - Wrote Parquet to out.parquet
+2025-11-26 17:57:00,453 - INFO - ETL completed.
+2025-11-26 17:59:13,037 - INFO - Reading data from input.csv
+2025-11-26 17:59:13,051 - INFO - loaded 6 rows
+2025-11-26 17:59:13,052 - INFO - Starting cleaning
+2025-11-26 17:59:13,058 - INFO - Cleaning done. Rows now: 5
+2025-11-26 17:59:13,062 - INFO - Wrote CSV to output.csv
+2025-11-26 17:59:13,115 - INFO - Wrote Parquet to output.parquet
+2025-11-26 17:59:13,116 - INFO - ETL completed.
+2025-11-26 17:59:13,119 - INFO - Reading data from input.csv
+2025-11-26 17:59:13,122 - INFO - loaded 6 rows
+2025-11-26 17:59:13,122 - INFO - Starting cleaning
+2025-11-26 17:59:13,126 - INFO - Cleaning done. Rows now: 5
+2025-11-26 17:59:13,128 - INFO - Wrote CSV to out.csv
+2025-11-26 17:59:13,132 - INFO - Wrote Parquet to out.parquet
+2025-11-26 17:59:13,132 - INFO - ETL completed.
+2025-11-27 11:29:53,886 - INFO - Reading data from input.csv
+2025-11-27 11:29:54,054 - INFO - loaded 6 rows
+2025-11-27 11:29:54,054 - INFO - Starting cleaning
+2025-11-27 11:29:54,062 - INFO - Cleaning done. Rows now: 5
+2025-11-27 11:29:54,068 - INFO - Wrote CSV to output.csv
+2025-11-27 11:29:54,154 - INFO - Wrote Parquet to output.parquet
+2025-11-27 11:29:54,154 - INFO - ETL completed.
+2025-11-27 11:29:54,159 - INFO - Reading data from missing.csv
+2025-11-27 11:29:54,160 - ERROR - Error reading data: [Errno 2] No such file or directory: 'missing.csv'
+2025-11-27 11:29:54,160 - ERROR - Exiting due to read failure.
+2025-11-27 11:30:54,830 - INFO - Reading data from input.csv
+2025-11-27 11:30:54,861 - INFO - loaded 5 rows
+2025-11-27 11:30:54,861 - INFO - Starting cleaning
+2025-11-27 11:30:54,866 - INFO - Cleaning done. Rows now: 5
+2025-11-27 11:30:54,871 - INFO - Wrote CSV to output.csv
+2025-11-27 11:30:54,924 - INFO - Wrote Parquet to output.parquet
+2025-11-27 11:30:54,924 - INFO - ETL completed.
+2025-11-27 11:30:54,927 - INFO - Reading data from input.csv
+2025-11-27 11:30:54,930 - INFO - loaded 5 rows
+2025-11-27 11:30:54,930 - INFO - Starting cleaning
+2025-11-27 11:30:54,933 - INFO - Cleaning done. Rows now: 5
+2025-11-27 11:30:55,061 - INFO - Wrote CSV to cleaned_output.csv
+2025-11-27 11:30:55,066 - INFO - Wrote Parquet to cleaned_output.parquet
+2025-11-27 11:30:55,066 - INFO - ETL completed.
+2025-11-27 11:32:04,910 - INFO - Reading data from input.csv
+2025-11-27 11:32:04,923 - INFO - loaded 5 rows
+2025-11-27 11:32:04,923 - INFO - Starting cleaning
+2025-11-27 11:32:04,926 - INFO - Cleaning done. Rows now: 5
+2025-11-27 11:32:04,930 - INFO - Wrote CSV to output.csv
+2025-11-27 11:32:04,978 - INFO - Wrote Parquet to output.parquet
+2025-11-27 11:32:04,978 - INFO - ETL completed.
+2025-11-27 11:32:04,981 - INFO - Reading data from missing.csv
+2025-11-27 11:32:04,982 - ERROR - Error reading data: [Errno 2] No such file or directory: 'missing.csv'
+2025-11-27 11:32:04,982 - ERROR - Exiting due to read failure.
+2025-11-27 12:09:39,741 - INFO - Reading data from input.csv
+2025-11-27 12:09:39,861 - INFO - loaded 5 rows
+2025-11-27 12:09:39,861 - INFO - Starting cleaning
+2025-11-27 12:09:39,866 - INFO - Cleaning done. Rows now: 5
+2025-11-27 12:09:39,873 - INFO - Wrote CSV to output.csv
+2025-11-27 12:09:39,935 - INFO - Wrote Parquet to output.parquet
+2025-11-27 12:09:39,935 - INFO - ETL completed.
+2025-11-27 12:09:39,940 - INFO - Reading data from missing.csv
+2025-11-27 12:09:39,940 - ERROR - Error reading data: [Errno 2] No such file or directory: 'missing.csv'
+2025-11-27 12:09:39,940 - ERROR - Exiting due to read failure.
+2025-11-27 12:13:49,763 - INFO - Reading data from input.csv
+2025-11-27 12:13:49,777 - INFO - loaded 5 rows
+2025-11-27 12:13:49,777 - INFO - Starting cleaning
+2025-11-27 12:13:49,780 - INFO - Cleaning done. Rows now: 5
+2025-11-27 12:13:49,784 - INFO - Wrote CSV to output.csv
+2025-11-27 12:13:49,841 - INFO - Wrote Parquet to output.parquet
+2025-11-27 12:13:49,841 - INFO - ETL completed.
+2025-11-27 12:13:49,845 - INFO - Reading data from missing.csv
+2025-11-27 12:13:49,845 - ERROR - Error reading data: [Errno 2] No such file or directory: 'missing.csv'
+2025-11-27 12:13:49,846 - ERROR - Exiting due to read failure.
+2025-11-27 12:17:00,628 - INFO - Reading data from input.csv
+2025-11-27 12:17:00,642 - INFO - loaded 5 rows
+2025-11-27 12:17:00,642 - INFO - Starting cleaning
+2025-11-27 12:17:00,645 - INFO - Cleaning done. Rows now: 5
+2025-11-27 12:17:00,649 - INFO - Wrote CSV to output.csv
+2025-11-27 12:17:00,703 - INFO - Wrote Parquet to output.parquet
+2025-11-27 12:17:00,703 - INFO - ETL completed.
+2025-11-27 12:17:00,707 - INFO - Reading data from data_corrupt.csv
+2025-11-27 12:17:00,707 - ERROR - Error reading data: [Errno 2] No such file or directory: 'data_corrupt.csv'
+2025-11-27 12:17:00,707 - ERROR - Exiting due to read failure.
+2025-11-27 12:17:23,534 - INFO - Reading data from input.csv
+2025-11-27 12:17:23,547 - INFO - loaded 5 rows
+2025-11-27 12:17:23,547 - INFO - Starting cleaning
+2025-11-27 12:17:23,550 - INFO - Cleaning done. Rows now: 5
+2025-11-27 12:17:23,554 - INFO - Wrote CSV to output.csv
+2025-11-27 12:17:23,604 - INFO - Wrote Parquet to output.parquet
+2025-11-27 12:17:23,605 - INFO - ETL completed.
+2025-11-27 12:17:23,608 - INFO - Reading data from corrupt.csv
+2025-11-27 12:17:23,613 - INFO - loaded 5 rows
+2025-11-27 12:17:23,613 - INFO - Starting cleaning
+2025-11-27 12:17:23,616 - INFO - Cleaning done. Rows now: 5
+2025-11-27 12:17:23,618 - INFO - Wrote CSV to cleaned_output.csv
+2025-11-27 12:17:23,622 - INFO - Wrote Parquet to cleaned_output.parquet
+2025-11-27 12:17:23,622 - INFO - ETL completed.
+2025-11-27 12:23:17,853 - INFO - Reading data from input.csv
+2025-11-27 12:23:17,976 - INFO - loaded 5 rows
+2025-11-27 12:23:17,977 - INFO - Starting cleaning
+2025-11-27 12:23:17,984 - INFO - Cleaning done. Rows now: 5
+2025-11-27 12:23:17,990 - INFO - Wrote CSV to output.csv
+2025-11-27 12:23:18,059 - INFO - Wrote Parquet to output.parquet
+2025-11-27 12:23:18,059 - INFO - ETL completed.
+2025-11-27 12:23:18,065 - INFO - Reading data from corrupt.csv
+2025-11-27 12:23:18,089 - INFO - loaded 5 rows
+2025-11-27 12:23:18,089 - INFO - Starting cleaning
+2025-11-27 12:23:18,092 - INFO - Cleaning done. Rows now: 5
+2025-11-27 12:23:18,094 - INFO - Wrote CSV to cleaned_output.csv
+2025-11-27 12:23:18,100 - INFO - Wrote Parquet to cleaned_output.parquet
+2025-11-27 12:23:18,100 - INFO - ETL completed.
+2025-11-27 12:48:04,665 - INFO - Reading data from input.csv
+2025-11-27 12:48:04,708 - INFO - loaded 5 rows
+2025-11-27 12:48:04,709 - INFO - Starting cleaning
+2025-11-27 12:48:04,734 - INFO - Cleaning done. Rows now: 5
+2025-11-27 12:48:04,742 - INFO - Wrote CSV to output.csv
+2025-11-27 12:48:04,924 - INFO - Wrote Parquet to output.parquet
+2025-11-27 12:48:04,924 - INFO - ETL completed.
+2025-11-27 12:48:04,929 - INFO - Reading data from corrupt.csv
+2025-11-27 12:48:04,933 - INFO - loaded 5 rows
+2025-11-27 12:48:04,933 - INFO - Starting cleaning
+2025-11-27 12:48:04,935 - INFO - Cleaning done. Rows now: 5
+2025-11-27 12:48:04,937 - INFO - Wrote CSV to cleaned_output.csv
+2025-11-27 12:48:04,943 - INFO - Wrote Parquet to cleaned_output.parquet
+2025-11-27 12:48:04,943 - INFO - ETL completed.
+2025-11-27 12:50:42,731 - INFO - Reading data from input.csv
+2025-11-27 12:50:42,769 - INFO - loaded 6 rows
+2025-11-27 12:50:42,770 - INFO - Starting cleaning
+2025-11-27 12:50:42,787 - INFO - Cleaning done. Rows now: 5
+2025-11-27 12:50:42,791 - INFO - Wrote CSV to output.csv
+2025-11-27 12:50:42,851 - INFO - Wrote Parquet to output.parquet
+2025-11-27 12:50:42,851 - INFO - ETL completed.
+2025-11-27 12:50:42,854 - INFO - Reading data from corrupt.csv
+2025-11-27 12:50:42,858 - INFO - loaded 5 rows
+2025-11-27 12:50:42,858 - INFO - Starting cleaning
+2025-11-27 12:50:42,861 - INFO - Cleaning done. Rows now: 5
+2025-11-27 12:50:42,863 - INFO - Wrote CSV to cleaned_output.csv
+2025-11-27 12:50:42,867 - INFO - Wrote Parquet to cleaned_output.parquet
+2025-11-27 12:50:42,867 - INFO - ETL completed.
+2025-11-27 13:56:36,400 - INFO - Reading data from input.csv
+2025-11-27 13:56:36,567 - INFO - loaded 6 rows
+2025-11-27 14:01:36,598 - INFO - Reading data from input.csv
+2025-11-27 14:01:36,634 - INFO - loaded 7 rows
+2025-11-27 14:05:41,300 - INFO - __main__ - Loaded 7 rows from input.csv
+2025-11-27 14:05:41,300 - WARNING - __main__ - No id column found. Creating synthetic 'id' from the row index. If you have an id column, rename it to one of: ['id', 'identifier', 'emp_id', 'empid']
+2025-11-27 14:05:41,311 - INFO - __main__ - Dropped 2 rows due to missing or invalid id/value
+2025-11-27 14:05:41,312 - INFO - __main__ - Cleaning complete. Rows now: 5
+2025-11-27 14:05:41,319 - INFO - __main__ - Wrote CSV to cleaned_output.csv
+2025-11-27 14:05:41,516 - INFO - __main__ - Wrote Parquet to cleaned_output.parquet
+2025-11-27 14:05:41,516 - INFO - __main__ - ETL completed successfully.
+2025-11-27 14:06:52,436 - INFO - __main__ - Loaded 7 rows from input.csv
+2025-11-27 14:06:52,437 - WARNING - __main__ - No id column found. Creating synthetic 'id' from the row index. If you have an id column, rename it to one of: ['id', 'identifier', 'emp_id', 'empid']
+2025-11-27 14:06:52,441 - INFO - __main__ - Dropped 2 rows due to missing or invalid id/value
+2025-11-27 14:06:52,442 - INFO - __main__ - Cleaning complete. Rows now: 5
+2025-11-27 14:06:52,446 - INFO - __main__ - Wrote CSV to out.csv
+2025-11-27 14:06:52,504 - INFO - __main__ - Wrote Parquet to out.parquet
+2025-11-27 14:06:52,504 - INFO - __main__ - ETL completed successfully.
+2025-11-27 14:31:15,782 - INFO - __main__ - Loaded 10 rows from input.csv
+2025-11-27 14:31:15,783 - WARNING - __main__ - No id column found. Creating synthetic 'id' from the row index. If you have an id column, rename it to one of: ['id', 'identifier', 'emp_id', 'empid']
+2025-11-27 14:31:15,796 - INFO - __main__ - Dropped 2 rows due to missing or invalid id/value
+2025-11-27 14:31:15,799 - INFO - __main__ - Cleaning complete. Rows now: 8
+2025-11-27 14:31:15,810 - INFO - __main__ - Wrote CSV to out.csv
+2025-11-27 14:31:16,040 - INFO - __main__ - Wrote Parquet to out.parquet
+2025-11-27 14:31:16,040 - INFO - __main__ - ETL completed successfully.
